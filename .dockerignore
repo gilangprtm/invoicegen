@@ -1,0 +1,13 @@
+node_modules
+.output
+.git
+.env
+.env.*
+!.env.example
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+coverage
+RUNTIME_TEST.md
+RUNTIME_TEST_2.md
